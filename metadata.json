@@ -1,0 +1,8 @@
+
+{
+  "name": "Pramod Cloud Kitchen - Birendranagar",
+  "description": "The official website of Birendranagar's premier cloud kitchen. Fresh local food delivered directly to your doorstep.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
